@@ -4,8 +4,8 @@ This is a web APIs demo to retrieve Contact Info based on specific category This
 
 Main Details:
 > VaUSName(User login Display Name)
-> vaPhone (phone number)
-> vaEmail Address
+vaPhone (phone number)
+vaEmail Address
 
 Additional info:
 > IUSID (index running no for user)
